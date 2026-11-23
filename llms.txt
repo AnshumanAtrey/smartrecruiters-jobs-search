@@ -36,6 +36,7 @@ Source: https://github.com/AnshumanAtrey/smartrecruiters-jobs-search
 - Remote or onsite (workType): remote, hybrid or onsite; remote and hybrid as the company flagged them.
 - Posted in the last (postedWithin): 24 hours, 3 days, 7 days, 30 days, any time, or your own period.
 - Number of jobs (maxJobs): 100 by default, 0 for every match.
+- Only new jobs (onlyNewJobs): on, a run again returns only jobs no earlier run of it delivered, so a schedule never pays for a job twice.
 - Full details (includeDetails): adds the description, pay with its currency and period, reference number, city, region, country and country code.
 - Leave out words (excludeTerms): drops jobs whose title has these words.
 - Job type (employmentType): full-time, part-time, contract or intern (Casual counts as part-time); temporary or seasonal finds nothing.
