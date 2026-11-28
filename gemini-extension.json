@@ -1,0 +1,21 @@
+{
+  "name": "smartrecruiters-jobs-search",
+  "version": "1.0.0",
+  "description": "Search 2,900+ SmartRecruiters companies at once: titles, places, remote and hybrid work, job types, pay and exact posting times. Newest first, no login.",
+  "mcpServers": {
+    "smartrecruiters-jobs-search": {
+      "httpUrl": "https://mcp.apify.com?tools=anshumanatrey/smartrecruiters-jobs-search",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Apify API token",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true,
+      "description": "From Apify Console, Settings, API & Integrations. Runs bill to this account."
+    }
+  ]
+}
