@@ -1,0 +1,13 @@
+{
+  "name": "smartrecruiters-jobs-search",
+  "displayName": "SmartRecruiters Jobs Scraper & API - Remote, Last 24 Hours",
+  "description": "Search 2,900+ SmartRecruiters companies at once: titles, places, remote and hybrid work, job types, pay and exact posting times. Newest first, no login.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "homepage": "https://apify.com/anshumanatrey/smartrecruiters-jobs-search",
+  "repository": "https://github.com/AnshumanAtrey/smartrecruiters-jobs-search",
+  "license": "MIT"
+}

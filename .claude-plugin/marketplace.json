@@ -1,0 +1,14 @@
+{
+  "name": "smartrecruiters-jobs-search",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "smartrecruiters-jobs-search",
+      "source": "./",
+      "description": "Search 2,900+ SmartRecruiters companies at once: titles, places, remote and hybrid work, job types, pay and exact posting times. Newest first, no login."
+    }
+  ]
+}
